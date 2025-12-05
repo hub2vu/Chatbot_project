@@ -1,3 +1,6 @@
+https://www.figma.com/board/Kw4eWVuzQRcWsTBy2lKkLV/HateSlop_UX_Flow?node-id=0-1&t=vgbd2wDd31c57bl1-1
+
+
 # HateSlop 3기 엔지니어x프로듀서 합동 캐릭터 챗봇 프로젝트
 
 GOAL)
